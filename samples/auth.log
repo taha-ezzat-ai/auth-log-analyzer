@@ -1,0 +1,34 @@
+# Synthetic sshd-style log for the auth-log-analyzer learning project.
+# All IP addresses are from documentation ranges (RFC 5737):
+#   192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24
+# This file was generated. It is not a real server log. Do not add real logs.
+
+2026-12-01T02:01:15Z testhost sshd[1101]: Failed password for root from 192.0.2.10 port 54000 ssh2
+2026-12-01T02:01:35Z testhost sshd[1102]: Failed password for root from 192.0.2.10 port 54001 ssh2
+2026-12-01T02:01:55Z testhost sshd[1103]: Failed password for root from 192.0.2.10 port 54002 ssh2
+2026-12-01T02:02:15Z testhost sshd[1104]: Failed password for root from 192.0.2.10 port 54003 ssh2
+2026-12-01T02:02:35Z testhost sshd[1105]: Failed password for root from 192.0.2.10 port 54004 ssh2
+2026-12-01T02:02:55Z testhost sshd[1106]: Failed password for root from 192.0.2.10 port 54005 ssh2
+2026-12-01T02:03:15Z testhost sshd[1107]: Failed password for root from 192.0.2.10 port 54006 ssh2
+2026-12-01T02:03:35Z testhost sshd[1108]: Failed password for root from 192.0.2.10 port 54007 ssh2
+2026-12-01T02:03:55Z testhost sshd[1109]: Failed password for root from 192.0.2.10 port 54008 ssh2
+2026-12-01T02:04:15Z testhost sshd[1110]: Failed password for root from 192.0.2.10 port 54009 ssh2
+2026-12-01T02:04:35Z testhost sshd[1111]: Failed password for root from 192.0.2.10 port 54010 ssh2
+2026-12-01T02:04:55Z testhost sshd[1112]: Failed password for root from 192.0.2.10 port 54011 ssh2
+2026-12-01T02:05:15Z testhost sshd[1113]: Failed password for root from 192.0.2.10 port 54012 ssh2
+2026-12-01T02:05:35Z testhost sshd[1114]: Failed password for root from 192.0.2.10 port 54013 ssh2
+2026-12-01T02:06:20Z testhost sshd[1115]: Accepted password for root from 192.0.2.10 port 54100 ssh2
+2026-12-01T02:08:00Z testhost kernel: something unrelated that should be skipped
+2026-12-01T03:10:00Z testhost sshd[1116]: Failed password for invalid user oracle from 198.51.100.20 port 22 ssh2
+2026-12-01T03:10:08Z testhost sshd[1117]: Failed password for invalid user postgres from 198.51.100.20 port 22 ssh2
+2026-12-01T03:10:16Z testhost sshd[1118]: Failed password for invalid user admin from 198.51.100.20 port 22 ssh2
+2026-12-01T03:10:24Z testhost sshd[1119]: Failed password for invalid user test from 198.51.100.20 port 22 ssh2
+2026-12-01T03:10:32Z testhost sshd[1120]: Failed password for invalid user ubuntu from 198.51.100.20 port 22 ssh2
+2026-12-01T03:10:40Z testhost sshd[1121]: Failed password for invalid user mysql from 198.51.100.20 port 22 ssh2
+2026-12-01T03:10:48Z testhost sshd[1122]: Failed password for invalid user ftp from 198.51.100.20 port 22 ssh2
+2026-12-01T03:10:56Z testhost sshd[1123]: Failed password for invalid user guest from 198.51.100.20 port 22 ssh2
+2026-12-01T04:00:01Z testhost sshd[1124]: Failed password for taha from 203.0.113.5 port 22022 ssh2
+2026-12-01T04:00:08Z testhost sshd[1125]: Failed password for taha from 203.0.113.5 port 22022 ssh2
+2026-12-01T04:15:00Z testhost sshd[1126]: Accepted password for taha from 203.0.113.5 port 22022 ssh2
+
+# end of synthetic sample
